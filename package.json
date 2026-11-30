@@ -12,7 +12,7 @@
     "typecheck": "vp check --no-fmt --no-lint",
     "test": "vp test run",
     "test:integration": "vp test run --config vitest.integration.config.ts",
-    "prepare": "vp config"
+    "prepare": "vp config --no-agent"
   },
   "devDependencies": {
     "@0no-co/graphqlsp": "catalog:",
