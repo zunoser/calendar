@@ -16,9 +16,20 @@ catalog:
   graphql-request: 7.4.0
   ical-generator: 11.1.0
   jsonc-parser: 3.3.1
-  oxfmt: 0.63.0
-  oxlint: 1.78.0
-  tsx: 4.23.12
   typescript: 5.9.3
-  vitest: 4.1.10
   zod: 4.4.3
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vite-plus: 1.8.0
+overrides:
+  vite@*: "catalog:"
+minimumReleaseAgeExclude:
+  - vite-plus
+  - "@voidzero-dev/*"
+  - oxlint
+  - "@oxlint/*"
+  - tsrs
+  - "@tsrs/*"
+  - oxfmt
+  - "@oxfmt/*"
+  - vitest
+  - "@vitest/*"

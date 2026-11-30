@@ -1,5 +1,5 @@
-import { isoDate, type IsoDate } from "@zunoser/utils";
-import { describe, expect, it } from "vitest";
+import { isoDate } from "@zunoser/utils";
+import { describe, expect, it } from "vite-plus/test";
 import type { CalendarEvent } from "../src/service";
 import {
   addDays,
@@ -24,8 +24,8 @@ const event = (
   assignees: ["alice", "bob"],
   status: "Next",
   location: undefined,
-  startDate: options.startDate as IsoDate | undefined,
-  endDate: options.endDate as IsoDate | undefined,
+  startDate: options.startDate === undefined ? undefined : isoDate(options.startDate),
+  endDate: options.endDate === undefined ? undefined : isoDate(options.endDate),
   commentBodies: options.commentBodies ?? [],
   updatedAt: "2026-08-18T18:00:00Z",
 });
@@ -70,10 +70,10 @@ describe("filterDated", () => {
   });
 });
 
-describe("sortByStartDate", () => {
-  const day = (id: string, startDate: string, endDate = startDate) =>
-    filterDated([event(id, { startDate, endDate })])[0]!;
+const day = (id: string, startDate: string, endDate = startDate) =>
+  filterDated([event(id, { startDate, endDate })])[0]!;
 
+describe("sortByStartDate", () => {
   it("開始日 → 終了日 → ID の順でソートする", () => {
     const sorted = sortByStartDate([
       day("c", "2026-02-01"),

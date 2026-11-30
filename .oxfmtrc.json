@@ -1,5 +1,0 @@
-{
-  "$schema": "./node_modules/oxfmt/configuration_schema.json",
-  "ignorePatterns": ["README.md", ".direnv/**", "ics/**", "**/graphql-env.d.ts"],
-  "printWidth": 120
-}

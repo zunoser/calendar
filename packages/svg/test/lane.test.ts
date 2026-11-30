@@ -1,5 +1,5 @@
-import { isoDate, type IsoDate } from "@zunoser/utils";
-import { describe, expect, it } from "vitest";
+import { isoDate } from "@zunoser/utils";
+import { describe, expect, it } from "vite-plus/test";
 import { weekBars } from "../src/lane";
 import { monthWeeks } from "../src/month";
 
@@ -7,8 +7,8 @@ import { monthWeeks } from "../src/month";
 const week = monthWeeks("2026-09")[0]!;
 
 const event = (startDate: string, endDate = startDate) => ({
-  startDate: isoDate(startDate) as IsoDate,
-  endDate: isoDate(endDate) as IsoDate,
+  startDate: isoDate(startDate),
+  endDate: isoDate(endDate),
 });
 
 describe("weekBars", () => {

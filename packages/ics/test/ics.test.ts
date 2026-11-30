@@ -1,5 +1,5 @@
 import { isoDate } from "@zunoser/utils";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 import { toIcs, type IcsEvent } from "../src/index";
 
 const event = (overrides: Partial<IcsEvent> = {}): IcsEvent => ({
