@@ -96,6 +96,8 @@ pnpm zunocal readme "$path" --tag calendar:current
 
 Nix を利用する場合は、`direnv allow` または `nix develop` で Node.js と Corepack 管理の pnpm が入った開発環境を利用できる。
 
+ツールチェーンは [Vite+](https://viteplus.dev/) に統一している。lint・フォーマット・テスト・TS ファイルの実行は単一 CLI の `vp` / `vpx` が担い、設定はルートの `vite.config.ts` に集約している。型検査は tsgo ベースの `vp check` に統一しており（`pnpm typecheck` は `vp check --no-fmt --no-lint` のラッパー）、下記の `pnpm lint` などのスクリプトも `vp` コマンドの薄いラッパーである。`pnpm exec vp check` でフォーマット・lint・型検査をまとめて実行できる。
+
 ```sh
 npm run setup
 pnpm install

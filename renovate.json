@@ -8,7 +8,8 @@
     "security:minimumReleaseAgeNpm",
     ":semanticCommitTypeAll(chore)",
     ":enableVulnerabilityAlerts",
-    ":separateMajorReleases"
+    ":separateMajorReleases",
+    "group:vitePlus"
   ],
   "rangeStrategy": "pin"
 }

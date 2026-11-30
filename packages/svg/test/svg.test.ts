@@ -1,5 +1,5 @@
 import { isoDate } from "@zunoser/utils";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "vite-plus/test";
 import { toSvg, type SvgEvent } from "../src/svg";
 
 const event = (overrides: Partial<SvgEvent> = {}): SvgEvent => ({

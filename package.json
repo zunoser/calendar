@@ -5,22 +5,20 @@
   "type": "module",
   "scripts": {
     "setup": "corepack enable pnpm",
-    "zunocal": "tsx packages/cli/src/index.ts",
-    "lint": "oxlint .",
-    "fmt": "oxfmt .",
-    "fmt:check": "oxfmt --check .",
-    "typecheck": "pnpm -r typecheck",
-    "test": "vitest run",
-    "test:integration": "vitest run --config vitest.integration.config.ts"
+    "zunocal": "vpx packages/cli/src/index.ts",
+    "lint": "vp lint .",
+    "fmt": "vp fmt .",
+    "fmt:check": "vp fmt --check .",
+    "typecheck": "vp check --no-fmt --no-lint",
+    "test": "vp test run",
+    "test:integration": "vp test run --config vitest.integration.config.ts",
+    "prepare": "vp config --no-agent"
   },
   "devDependencies": {
     "@0no-co/graphqlsp": "catalog:",
     "@types/node": "catalog:",
-    "oxfmt": "catalog:",
-    "oxlint": "catalog:",
-    "tsx": "catalog:",
     "typescript": "catalog:",
-    "vitest": "catalog:"
+    "vite-plus": "catalog:"
   },
   "engines": {
     "node": ">=24"
