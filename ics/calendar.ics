@@ -723,6 +723,32 @@ DESCRIPTION:2026年12月19日（土）、韓国・ソウルで開催。\n\
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/96
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABjr2Dxw
+SEQUENCE:0
+DTSTAMP:20261130T054353Z
+DTSTART;VALUE=DATE:20261219
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:宇治市×京阪 響け！ユーフォニアム コラボレー
+ ションフェスタ2026
+LOCATION:宇治市文化センター 大ホール
+DESCRIPTION:『響け！ユーフォニアム』の舞台・宇治市で
+ のコラボフェスタ。時刻は日本時間（JST）。\n\n■ 吹奏
+ 楽祭＆限定ライブ\n- 2026年12月19日（土）13:30～16:20（開
+ 場 12:45）\n- 会場：宇治市文化センター 大ホール\n- 宇
+ 治エリアの高校をはじめとした5校の吹奏楽部による吹
+ 奏楽祭「Enjoy吹奏楽！」＋主題歌アーティスト・TRUEに
+ よるイベント限定ライブ\n\n■ その他\n- 舞台探訪ウォ
+ ーク：2026年12月19日（土）8:30～11:30\n- 商店街周遊企画
+ ：2026年12月19日（土）～26日（土）\n\n公式発表（京阪プ
+ レスリリース）：https://www.mapion.co.jp/news/release/ap641009-all
+ /\n報道：https://www.oricon.co.jp/news/2487853/\n関連：宇治でお
+ 祭りフェスティバル（第10回）（#115）、『響け！ユー
+ フォニアム』公式吹奏楽コンサート（#112）\n\nhttps://gith
+ ub.com/zunoser/calendar/issues/119
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/119
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABaXwSbQ
 SEQUENCE:0
 DTSTAMP:20261027T194516Z
@@ -832,6 +858,27 @@ DESCRIPTION:シリーズ完結記念、過去最大規模の3都市公演
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/112
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABjphHDA
+SEQUENCE:0
+DTSTAMP:20261130T020825Z
+DTSTART;VALUE=DATE:20270222
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:REJECT Fes. Vol.1 "Shine as One"
+LOCATION:KT Zepp Yokohama
+DESCRIPTION:eスポーツチーム「REJECT」所属VTuber6名による3D
+ ライブ。時刻は日本時間（JST）。\n\n- 2027年2月22日（月
+ ）OPEN 17:00 / START 18:00\n- 会場：KT Zepp Yokohama\n- 出演：天
+ 鬼ぷるる、dtto.、とおこ、乾伸一郎、ラクシャーナ、カ
+ プラ・リブラス\n- チケット：REJECT公式ファンクラブ先
+ 行抽選 2026-12-20 19:00～2027-01-02 19:00、一般抽選 2027-01-15 19
+ :00～01-25 23:59、先着販売 2027-02-08 19:00～02-22。料金・券
+ 種は後日発表\n\n公式発表：https://x.com/i/status/21262547048083
+ 82650\nプレスリリース：https://www.asahi.com/and/pressrelease/1708
+ 8211\n\nhttps://github.com/zunoser/calendar/issues/117
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/117
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABNQrLEQ
 SEQUENCE:0
 DTSTAMP:20260820T174721Z
@@ -841,6 +888,32 @@ X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:fa0311 誕生日2027
 DESCRIPTION:https://github.com/zunoser/calendar/issues/14
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/14
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABjr1aIA
+SEQUENCE:0
+DTSTAMP:20261130T054304Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:hololive SUPER EXPO 2027 / hololive 8th fes. Brand-New Fanfare
+LOCATION:幕張メッセ
+DESCRIPTION:ホロライブプロダクション全体イベント。時
+ 刻は日本時間（JST）。\n\n■ hololive SUPER EXPO 2027 Supported B
+ y BANDAI\n- 2027年3月12日（金）～14日（日）開場 9:00／閉場
+  19:00（最終日は18:00まで、最終入場は1時間前）\n- 会場
+ ：幕張メッセ 国際展示場4-6ホール＆幕張イベントホー
+ ル\n\n■ hololive 8th fes. Brand-New Fanfare Supported By LAWSON\n- STAG
+ E1：3月12日（金）開場 17:00／開演 18:30\n- hololive Dreams STAG
+ E：3月13日（土）開場 11:30／開演 13:00\n- STAGE2：3月13日（
+ 土）開場 17:00／開演 18:30\n- STAGE3：3月14日（日）開場 11:
+ 30／開演 13:00\n- 会場：幕張メッセ 国際展示場1-3ホール\
+ n\n- 1次先行（抽選）は2026年11月29日（日）23:59で終了。
+ 次回受付は公式サイトで確認\n\n公式：https://hololivepro.co
+ m/news/20261120-01-316/\n特設サイト：https://hololivesuperexpo.holol
+ ivepro.com/2027\n\nhttps://github.com/zunoser/calendar/issues/118
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/118
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABioBZOA
@@ -896,23 +969,41 @@ DESCRIPTION:「イキヅライブ！ LOVELIVE! BLUEBIRD」いきづらい
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/107
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABjpg8YA
+SEQUENCE:0
+DTSTAMP:20261130T020810Z
+DTSTART;VALUE=DATE:20270328
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:キラハピLive 2027
+LOCATION:天王洲アイル SONORRA
+DESCRIPTION:ボカロP出演のDJ LIVE「キラハピLive」。秋葉原
+ から天王洲アイル SONORRAへ移転し、初のライブハウス開
+ 催。時刻は日本時間（JST）。\n\n- 2027年3月28日（日）OPEN
+  15:30（予定）\n- 会場：天王洲アイル SONORRA\n- 出演者（
+ ボカロP）・チケット情報は後日公開\n\n公式発表：https:
+ //x.com/i/status/2126239615334207919\n\nhttps://github.com/zunoser/calenda
+ r/issues/116
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/116
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABiRcAkQ
 SEQUENCE:0
-DTSTAMP:20261125T012355Z
+DTSTAMP:20261201T032557Z
 DTSTART;VALUE=DATE:20270418
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:技術書典22
-DESCRIPTION:## 技術書典22\n\n- 開催日: 2027-04-18（日）\n- 開
- 催地: 池袋（会場は未発表）\n- 時間・オンライン会期
- ・サークル募集要項: 未発表\n\n### 日程の出典と注意\n
- 現時点（2026-11-25）で公式発表はまだ出ていない。日程
- は2027年の同人イベント日程表が「確定」として掲載し
- たものに基づく先行登録。\n\n- https://marushiki.tonari-doujin.
- com/doujin-event-schedule-2027/\n- 公式: https://techbookfest.org/\n\n
- 公式発表が出たら、会場・時間・オンライン会期をこ
- のIssueに追記すること。\n\nhttps://github.com/zunoser/calendar/is
- sues/109
+LOCATION:池袋サンシャインシティ
+DESCRIPTION:## 技術書典22\n\n- 開催日: 2027-04-18（日）\n- 会
+ 場: 池袋サンシャインシティ\n- 時間・オンライン会期
+ ・サークル募集要項: 未発表\n\n### 公式発表（2026-11-28）
+ \n公式X @techbookfest が2026-11-28に発表：技術書典22は2027年4
+ 月18日（日）に池袋サンシャインシティにて開催。\n\n- 
+ https://x.com/techbookfest/status/2126473891124248809\n- 公式: https://t
+ echbookfest.org/\n\nオンライン会期・時間・サークル募集要
+ 項は今後発表。公式発表が出たらこのIssueに追記するこ
+ と。\n\nhttps://github.com/zunoser/calendar/issues/109
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/109
 END:VEVENT
 BEGIN:VEVENT
@@ -960,6 +1051,28 @@ DESCRIPTION:DUSTCELLの全国7都市ワンマンツアー。2026年11月23
  ttps://x.com/i/status/2124843567067877720\nhttps://natalie.mu/music/news/6
  99300\n\nhttps://github.com/zunoser/calendar/issues/110
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/110
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABjpgomw
+SEQUENCE:0
+DTSTAMP:20261130T020743Z
+DTSTART;VALUE=DATE:20270612
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:宇治でお祭りフェスティバル（第10回）
+LOCATION:宇治市文化センター 大ホール
+DESCRIPTION:『響け！ユーフォニアム』10回目の宇治イベン
+ ト。トーク＋朗読。時刻は日本時間（JST）。\n\n- 2027年6
+ 月12日（土）1部 15:00～／2部 18:00～\n- 会場：京都・宇治
+ 市文化センター 大ホール\n- 出演：黒沢ともよ（黄前久
+ 美子 役）、朝井彩加（加藤葉月 役）、豊田萌絵（川島
+ 緑輝 役）、安済知佳（高坂麗奈 役）\n- 料金：5\,500円
+ （税込）\n- チケット情報は後日発表\n\n公式発表：https:
+ //x.com/i/status/2126922858005733798\n関連：『響け！ユーフォニ
+ アム』公式吹奏楽コンサート 北宇治高校吹奏楽部 第10
+ 回定期演奏会（#112）\n\nhttps://github.com/zunoser/calendar/issues
+ /115
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/115
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABhoHEKA
