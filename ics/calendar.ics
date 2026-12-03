@@ -749,6 +749,33 @@ DESCRIPTION:『響け！ユーフォニアム』の舞台・宇治市で
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/119
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABkthfTw
+SEQUENCE:0
+DTSTAMP:20261203T014537Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270503
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:syudou Live Tour 2026-2027「UKA」
+LOCATION:オリックス劇場（12/19）／Shibuya LOVEZ（1/28）／横
+ 浜BUNTAI（5/2）
+DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
+ lbum「UKA」を引っ提げたツアー。NIGHT HIKE 2026 in 幕張にも
+ 出演。時刻は日本時間（JST）。\n\n- 2026年12月19日（土）
+ 大阪：オリックス劇場 — OPEN 17:00 / START 18:00\n- 2027年1月
+ 28日（木）東京：Shibuya LOVEZ — OPEN 17:30 / START 18:30\n- 2027
+ 年5月2日（日）神奈川：横浜BUNTAI（追加公演） — OPEN 17
+ :00 / START 18:00\n\n- 料金：¥8\,800（全席指定、東京公演の
+ みドリンク代別）\n- チケット：大阪公演 一般発売中／
+ 横浜追加公演 2nd Album「UKA」封入先行 2026年11月2日〜12月
+ 20日23:59／東京公演の追加席抽選は終了\n- 愛知公演（202
+ 6年11月7日）は終了済み\n\n公式：https://www.a-sketch.com/artis
+ t/syudou-syudou%E5%95%86%E5%BA%97-2/information/\nチケット：https://w
+ .pia.jp/t/syudou-tour26-27/ ／ https://l-tike.com/syudou/ ／ https://epl
+ us.jp/syudou/\n\nhttps://github.com/zunoser/calendar/issues/120
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/120
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABaXwSbQ
 SEQUENCE:0
 DTSTAMP:20261027T194516Z
@@ -781,6 +808,32 @@ X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:C109
 DESCRIPTION:https://github.com/zunoser/calendar/issues/15
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/15
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABktjUQg
+SEQUENCE:0
+DTSTAMP:20261203T014753Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:hololive RECORDS MUSIC STAGE 2027
+LOCATION:Kアリーナ横浜
+DESCRIPTION:ホロライブの音楽レーベル「hololive RECORDS」初
+ のリアルライブ。時刻は日本時間（JST）。\n\n- DAY1：2027
+ 年1月9日（土）／DAY2：2027年1月10日（日）\n- 会場：Kア
+ リーナ横浜\n- 出演 DAY1：AZKi、ハコス・ベールズ、さく
+ らみこ、ReGLOSS ／ DAY2：角巻わため、こぼ・かなえる、
+ 白上フブキ、FLOW GLOW\n- 開場・開演時刻は未公表（公式
+ 発表待ち）\n\n- 料金：S席・バルコニー席 15\,000円／A席 
+ 11\,000円／B席 9\,000円\n- チケット：一般発売 2026年12月19
+ 日（土）10:00〜（ローチケ・先着）。1次・2次先行は終
+ 了\n- 配信：SPWN・ZAIKO（単日券 6\,800円／2DAYS通し券 12\,00
+ 0円、アーカイブは2027年2月10日23:59まで）\n\n公式：https:
+ //hololive-records.com/musicstage2027\n発表：2026年10月20日（PR TIM
+ ES／カバー株式会社）\n\nhttps://github.com/zunoser/calendar/issue
+ s/121
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/121
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABhTF4hg
@@ -914,6 +967,33 @@ DESCRIPTION:ホロライブプロダクション全体イベント。時
  m/news/20261120-01-316/\n特設サイト：https://hololivesuperexpo.holol
  ivepro.com/2027\n\nhttps://github.com/zunoser/calendar/issues/118
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/118
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABktkB1w
+SEQUENCE:0
+DTSTAMP:20261203T014848Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270411
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:初音ミクシンフォニー2027 featuring 39ch
+LOCATION:パシフィコ横浜 国立大ホール（3/13）／東京オペ
+ ラシティ コンサートホール（4/10）
+DESCRIPTION:バーチャルシンガー楽曲をフルオーケストラ
+ で演奏するコンサート。時刻は日本時間（JST）。\n\n- 
+ 横浜公演 2027年3月13日（土）パシフィコ横浜 国立大ホ
+ ール — 開場17:00／開演18:00。指揮：栗田博文、演奏：
+ 東京フィルハーモニー交響楽団、司会：初音ミク\n- 東
+ 京公演 2027年4月10日（土）東京オペラシティ コンサー
+ トホール — 開場13:30／開演14:30。指揮：佐々木新平、
+ 演奏：東京フィルハーモニー交響楽団、司会：藤田咲\n
+ ※東京公演はフルオーケストラによる生演奏のみで、
+ 初音ミクの歌唱やスクリーン映像による演出なし\n\n- 
+ 料金：SS席 18\,000円／S席 9\,900円／A席 8\,800円／U-18席 3\,9
+ 00円（横浜公演、eventernoteより）\n- チケット：ローソン
+ チケットで先行受付中\n\n公式：https://sp.wmg.jp/mikusymphony/
+ 2027featuring39ch/\n\nhttps://github.com/zunoser/calendar/issues/122
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/122
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABioBZOA
