@@ -10,11 +10,16 @@ export interface IcsEvent {
   body: string;
   url: string;
   location?: string;
+  /** Issue の Priority フィールドの選択肢名 */
+  priority?: string;
   startDate: IsoDate;
   /** この日を含む */
   endDate: IsoDate;
   updatedAt: string;
 }
+
+// Priority の選択肢を RFC 5545 の PRIORITY (1 が最高、9 が最低) に対応付ける
+const icsPriorities: Record<string, number> = { Urgent: 1, High: 3, Medium: 5, Low: 9 };
 
 // 終了日 (含む) の翌日。RFC 5545 の DTEND は非包含なのでこれを渡す
 const nextDay = (date: IsoDate) =>
@@ -37,6 +42,7 @@ export const toIcs = (events: readonly IcsEvent[], calendarName: string) => {
       summary: event.title,
       url: event.url,
       ...(event.location ? { location: event.location } : {}),
+      ...(event.priority && event.priority in icsPriorities ? { priority: icsPriorities[event.priority] } : {}),
       description: event.body === "" ? event.url : `${event.body}\n\n${event.url}`,
       stamp: event.updatedAt,
     });

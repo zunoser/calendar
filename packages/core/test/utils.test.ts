@@ -24,6 +24,7 @@ const event = (
   assignees: ["alice", "bob"],
   status: "Next",
   location: undefined,
+  priority: undefined,
   startDate: options.startDate === undefined ? undefined : isoDate(options.startDate),
   endDate: options.endDate === undefined ? undefined : isoDate(options.endDate),
   commentBodies: options.commentBodies ?? [],
