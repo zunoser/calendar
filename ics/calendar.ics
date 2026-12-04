@@ -749,9 +749,29 @@ DESCRIPTION:『響け！ユーフォニアム』の舞台・宇治市で
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/119
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABlFoIRw
+SEQUENCE:0
+DTSTAMP:20261204T032810Z
+DTSTART;VALUE=DATE:20261219
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:syudou Live Tour 2026-2027「UKA」大阪公演
+LOCATION:オリックス劇場
+DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
+ lbum「UKA」を引っ提げたツアーの大阪公演。時刻は日本
+ 時間（JST）。\n\n- 2026年12月19日（土）大阪：オリックス
+ 劇場 — OPEN 17:00 / START 18:00\n\n- 料金：¥8\,800（全席指定
+ ）\n- チケット：一般発売中\n\n公式：https://www.a-sketch.com
+ /artist/syudou-syudou%E5%95%86%E5%BA%97-2/information/\nチケット：htt
+ ps://w.pia.jp/t/syudou-tour26-27/ ／ https://l-tike.com/syudou/ ／ https
+ ://eplus.jp/syudou/\n\n（#120 から日付ごとに分割）\n\nhttps://g
+ ithub.com/zunoser/calendar/issues/123
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/123
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABkthfTw
 SEQUENCE:0
-DTSTAMP:20261203T014537Z
+DTSTAMP:20261204T035438Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270503
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -858,6 +878,26 @@ DESCRIPTION:2027年1月15日（金）開催。時刻は日本時間（JST
  ト：https://zerotokyo.zaiko.io\n\nhttps://github.com/zunoser/calendar/is
  sues/102
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/102
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABlFpW4g
+SEQUENCE:0
+DTSTAMP:20261204T032941Z
+DTSTART;VALUE=DATE:20270128
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:syudou Live Tour 2026-2027「UKA」東京公演
+LOCATION:Shibuya LOVEZ
+DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
+ lbum「UKA」を引っ提げたツアーの東京公演。時刻は日本
+ 時間（JST）。\n\n- 2027年1月28日（木）東京：Shibuya LOVEZ 
+ — OPEN 17:30 / START 18:30\n\n- 料金：¥8\,800（全席指定、ド
+ リンク代別）\n- チケット：追加席抽選は終了\n\n公式：
+ https://www.a-sketch.com/artist/syudou-syudou%E5%95%86%E5%BA%97-2/informat
+ ion/\nチケット：https://w.pia.jp/t/syudou-tour26-27/ ／ https://l-ti
+ ke.com/syudou/ ／ https://eplus.jp/syudou/\n\n（#120 から日付ごと
+ に分割）\n\nhttps://github.com/zunoser/calendar/issues/124
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/124
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABhn7Ipw
@@ -1087,6 +1127,27 @@ DESCRIPTION:## 技術書典22\n\n- 開催日: 2027-04-18（日）\n- 会
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/109
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABlFpfWA
+SEQUENCE:0
+DTSTAMP:20261204T032952Z
+DTSTART;VALUE=DATE:20270502
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:syudou Live Tour 2026-2027「UKA」横浜公演（追加公演）
+LOCATION:横浜BUNTAI
+DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
+ lbum「UKA」を引っ提げたツアーの追加公演。時刻は日本
+ 時間（JST）。\n\n- 2027年5月2日（日）神奈川：横浜BUNTAI
+ （追加公演） — OPEN 17:00 / START 18:00\n\n- 料金：¥8\,800（
+ 全席指定）\n- チケット：2nd Album「UKA」封入先行 2026年11
+ 月2日〜12月20日23:59\n\n公式：https://www.a-sketch.com/artist/syud
+ ou-syudou%E5%95%86%E5%BA%97-2/information/\nチケット：https://w.pia.j
+ p/t/syudou-tour26-27/ ／ https://l-tike.com/syudou/ ／ https://eplus.jp/
+ syudou/\n\n（#120 から日付ごとに分割）\n\nhttps://github.com/zu
+ noser/calendar/issues/125
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/125
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABioB1Aw
 SEQUENCE:0
 DTSTAMP:20261126T030917Z
@@ -1178,7 +1239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABNj8Miw
 SEQUENCE:0
-DTSTAMP:20260820T174728Z
+DTSTAMP:20261204T033120Z
 DTSTART;VALUE=DATE:20270810
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
