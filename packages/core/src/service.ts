@@ -92,6 +92,7 @@ export const getGitHubCalendar = async (options: Config) => {
         assignees: (issue.assignees.nodes ?? []).flatMap((assignee) => (assignee === null ? [] : [assignee.login])),
         status: strings.get(options.statusField.name),
         location: texts.get("Location"),
+        priority: strings.get("Priority"),
         startDate: dates.get(options.dateFields.start),
         endDate: dates.get(options.dateFields.end),
         commentBodies: (issue.comments?.nodes ?? []).flatMap((comment) => (comment === null ? [] : [comment.body])),

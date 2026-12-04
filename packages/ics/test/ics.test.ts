@@ -38,6 +38,16 @@ describe("toIcs", () => {
     expect(toIcs([event()], "calendar")).not.toContain("LOCATION");
   });
 
+  it("Priority があれば PRIORITY に対応付ける", () => {
+    expect(toIcs([event({ priority: "Urgent" })], "calendar")).toContain("PRIORITY:1\r\n");
+    expect(toIcs([event({ priority: "Low" })], "calendar")).toContain("PRIORITY:9\r\n");
+  });
+
+  it("Priority がない、または未知の選択肢なら PRIORITY を省略する", () => {
+    expect(toIcs([event()], "calendar")).not.toContain("PRIORITY");
+    expect(toIcs([event({ priority: "Unknown" })], "calendar")).not.toContain("PRIORITY");
+  });
+
   it("単日イベントは DTEND を省略する", () => {
     expect(toIcs([event()], "calendar")).not.toContain("DTEND");
   });
