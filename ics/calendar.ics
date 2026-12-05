@@ -769,33 +769,6 @@ DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/123
 END:VEVENT
 BEGIN:VEVENT
-UID:I_kwDOT8rdKs8AAAABkthfTw
-SEQUENCE:0
-DTSTAMP:20261204T035438Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270503
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:syudou Live Tour 2026-2027「UKA」
-LOCATION:オリックス劇場（12/19）／Shibuya LOVEZ（1/28）／横
- 浜BUNTAI（5/2）
-DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
- lbum「UKA」を引っ提げたツアー。NIGHT HIKE 2026 in 幕張にも
- 出演。時刻は日本時間（JST）。\n\n- 2026年12月19日（土）
- 大阪：オリックス劇場 — OPEN 17:00 / START 18:00\n- 2027年1月
- 28日（木）東京：Shibuya LOVEZ — OPEN 17:30 / START 18:30\n- 2027
- 年5月2日（日）神奈川：横浜BUNTAI（追加公演） — OPEN 17
- :00 / START 18:00\n\n- 料金：¥8\,800（全席指定、東京公演の
- みドリンク代別）\n- チケット：大阪公演 一般発売中／
- 横浜追加公演 2nd Album「UKA」封入先行 2026年11月2日〜12月
- 20日23:59／東京公演の追加席抽選は終了\n- 愛知公演（202
- 6年11月7日）は終了済み\n\n公式：https://www.a-sketch.com/artis
- t/syudou-syudou%E5%95%86%E5%BA%97-2/information/\nチケット：https://w
- .pia.jp/t/syudou-tour26-27/ ／ https://l-tike.com/syudou/ ／ https://epl
- us.jp/syudou/\n\nhttps://github.com/zunoser/calendar/issues/120
-URL;VALUE=URI:https://github.com/zunoser/calendar/issues/120
-END:VEVENT
-BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABaXwSbQ
 SEQUENCE:0
 DTSTAMP:20261027T194516Z
@@ -828,6 +801,23 @@ X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:C109
 DESCRIPTION:https://github.com/zunoser/calendar/issues/15
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/15
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABljFX7Q
+SEQUENCE:0
+DTSTAMP:20261205T171003Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:MOGRA COUNTDOWN PARTY 26/27
+LOCATION:MOGRA（秋葉原）
+DESCRIPTION:秋葉原MOGRAのカウントダウンパーティー。\n\n- 
+ 開催日時: 2026年12月31日（木）20:30 〜 2027年1月1日（金）
+ 5:00（JST）\n- 会場: MOGRA（秋葉原）\n- 出演: TeddyLoid、原
+ 口沙輔、Aiobahn +81 ほか\n- 出典: https://x.com/MOGRAstaff/status/
+ 2128817081831526631\n\nhttps://github.com/zunoser/calendar/issues/127
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/127
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABktjUQg
