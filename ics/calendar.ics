@@ -890,6 +890,32 @@ DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/124
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABl7eNZw
+SEQUENCE:0
+DTSTAMP:20261207T070956Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:PROJECT IM@S vα-liv 3rdLIVE & MEETING -QONNECT AS ONE- 名古屋
+ 公演
+LOCATION:愛知県芸術劇場 大ホール
+DESCRIPTION:アイドルマスターのVTuberプロジェクト「vα-liv
+ （ヴイアラ）」の3rdライブ。時刻は日本時間（JST）。\n
+ \n- 2027年1月30日（土）PRODUCER MEETING in NAGOYA — 開場16:00／
+ 開演17:00（予定）\n- 2027年1月31日（日）3rdLIVE in NAGOYA — 
+ 昼公演 開場13:00／開演14:00（予定）、夜公演 開場17:00／
+ 開演18:00（予定）\n- 会場：愛知県芸術劇場 大ホール\n- 
+ 出演：灯里愛夏／上水流宇宙／レトラ\n- チケット：現
+ 地チケット2次先行 2026年12月15日（火）23:59まで（アソ
+ ビストア）\n- 東京公演は2027年3月21日（日）・22日（月
+ ・祝）日本工学院アリーナ（別Issue）\n\n公式：https://ido
+ lmaster-official.jp/va-liv/event/3rd_live\n出典ポスト：https://x.com
+ /i/status/2129508649806844079\n\nhttps://github.com/zunoser/calendar/issue
+ s/128
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/128
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABhn7Ipw
 SEQUENCE:0
 DTSTAMP:20261123T030745Z
@@ -999,6 +1025,29 @@ DESCRIPTION:ホロライブプロダクション全体イベント。時
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/118
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABl7ew9g
+SEQUENCE:0
+DTSTAMP:20261207T071033Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:結束バンド ASIA TOUR 2027 “To Asia.” 大阪公演
+LOCATION:インテックス大阪5号館
+DESCRIPTION:アニメ『ぼっち・ざ・ろっく！』の劇中バン
+ ド・結束バンドのアジアツアー。時刻は日本時間（JST
+ ）。\n\n- 2027年3月13日（土）DAY1 — 開場16:30／開演18:00\n-
+  2027年3月14日（日）DAY2 — 開場11:30／開演13:00\n- 会場：
+ インテックス大阪5号館\n- チケット：大阪公演オフィシ
+ ャル2次先行 2026年12月14日（月）23:59まで（ローソンチ
+ ケット）\n\n■ 海外公演（同ツアー）\n- ソウル公演 2027
+ 年5月8日（土）KINTEX\n- 香港公演 2027年5月22日（土）AsiaWo
+ rld-Expo\n\n公式発表：https://www.oricon.co.jp/news/2490219/\n出典
+ ポスト：https://x.com/i/status/2129048127181041977\n\nhttps://github.c
+ om/zunoser/calendar/issues/130
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/130
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABktkB1w
 SEQUENCE:0
 DTSTAMP:20261203T014848Z
@@ -1050,6 +1099,32 @@ DESCRIPTION:「ガールズバンドクライ」のリアルバンド・
  ガールズバンドクライ』2027年3月21日〜28日 サンシャイ
  ン劇場\n\nhttps://github.com/zunoser/calendar/issues/111
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/111
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABl7eckA
+SEQUENCE:0
+DTSTAMP:20261207T071012Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270323
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:PROJECT IM@S vα-liv 3rdLIVE & MEETING -QONNECT AS ONE- 東京公
+ 演
+LOCATION:日本工学院アリーナ
+DESCRIPTION:アイドルマスターのVTuberプロジェクト「vα-liv
+ （ヴイアラ）」の3rdライブ。時刻は日本時間（JST）。\n
+ \n- 2027年3月21日（日）PRODUCER MEETING in TOKYO — 開場13:30／
+ 開演14:30（予定）＋ 3rdLIVE in TOKYO Day1 — 開場17:30／開演1
+ 8:30（予定）\n- 2027年3月22日（月・祝）3rdLIVE in TOKYO Day2 
+ — 開場15:30／開演16:30（予定）\n- 会場：日本工学院ア
+ リーナ\n- 出演：灯里愛夏／上水流宇宙／レトラ\n- チケ
+ ット：現地チケット2次先行 2026年12月15日（火）23:59ま
+ で（アソビストア）\n- 名古屋公演は2027年1月30日（土）
+ ・31日（日）愛知県芸術劇場 大ホール（#128）\n\n公式：
+ https://idolmaster-official.jp/va-liv/event/3rd_live\n出典ポスト：ht
+ tps://x.com/i/status/2129508649806844079\n\nhttps://github.com/zunoser/cal
+ endar/issues/129
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/129
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABhoHdZQ

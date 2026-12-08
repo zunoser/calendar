@@ -94,6 +94,7 @@
 <rect x="776" y="348" width="128" height="72" class="cell"/>
 <text x="782" y="364" class="sat">30</text>
 <svg x="522" y="376" width="124" height="16"><rect x="1" y="1" width="122" height="14" rx="3" class="bar" stroke="#f74761" stroke-width="2"/><text x="6" y="12" class="bar-text">syudou Live Tour 2026-2027「UKA」東京公演</text></svg>
+<svg x="778" y="376" width="124" height="16"><rect x="1" y="1" width="122" height="14" rx="3" class="bar" stroke="#f74761" stroke-width="2"/><text x="6" y="12" class="bar-text">PROJECT IM@S vα-liv 3rdLIVE &amp; MEETING -QONNECT AS ONE- 名古屋公演</text></svg>
 <rect x="8" y="420" width="128" height="72" class="cell"/>
 <text x="14" y="436" class="sun">31</text>
 <rect x="136" y="420" width="128" height="72" class="out"/>
@@ -102,4 +103,5 @@
 <rect x="520" y="420" width="128" height="72" class="out"/>
 <rect x="648" y="420" width="128" height="72" class="out"/>
 <rect x="776" y="420" width="128" height="72" class="out"/>
+<svg x="10" y="448" width="124" height="16"><rect x="1" y="1" width="122" height="14" rx="3" class="bar" stroke="#f74761" stroke-width="2"/><text x="6" y="12" class="bar-text">PROJECT IM@S vα-liv 3rdLIVE &amp; MEETING -QONNECT AS ONE- 名古屋公演</text></svg>
 </svg>
