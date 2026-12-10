@@ -657,7 +657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABdTNiYQ
 SEQUENCE:0
-DTSTAMP:20261107T160839Z
+DTSTAMP:20261210T002118Z
 DTSTART;VALUE=DATE:20261213
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
@@ -678,7 +678,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABN3eyug
 SEQUENCE:0
-DTSTAMP:20260824T004049Z
+DTSTAMP:20261210T002117Z
 DTSTART;VALUE=DATE:20261213
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
@@ -778,6 +778,31 @@ X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:クリスマス
 DESCRIPTION:https://github.com/zunoser/calendar/issues/92
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/92
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABm9up_w
+SEQUENCE:0
+DTSTAMP:20261210T013015Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270108
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:『最終楽章 響け！ユーフォニアム』後編〈つな
+ ぐ・つむぐ〉バースデー上映
+LOCATION:新宿ピカデリー／MOVIX京都／ミッドランドスクエ
+ ア シネマ
+DESCRIPTION:『最終楽章 響け！ユーフォニアム』後編のバ
+ ースデー上映。あすかと奏の誕生日にちなんだ再上映
+ で、入場者全員にバースデーカードをプレゼント。\n\n-
+  あすかバースデー上映：2026年12月25日（金）19:00の回\n-
+  奏バースデー上映：2027年1月7日（木）19:00の回\n- 会場
+ ：新宿ピカデリー／MOVIX京都／ミッドランドスクエア 
+ シネマ\n- チケット：一般座席 2\,100円（税込）\n- ロー
+ ソンチケット先行（抽選）：2026年12月7日18:00〜12月13日
+ （日）23:59\n\n出典：\n- https://x.com/i/status/2129863892738433218\
+ n- https://anime-eupho.com/news/\n\nhttps://github.com/zunoser/calendar/is
+ sues/133
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/133
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABNQzQEQ
@@ -988,6 +1013,27 @@ DESCRIPTION:eスポーツチーム「REJECT」所属VTuber6名による3D
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/117
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABm9tu-Q
+SEQUENCE:0
+DTSTAMP:20261210T012904Z
+DTSTART;VALUE=DATE:20270306
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:Neru × After the Rain「大東京茶会事件」
+LOCATION:東京ガーデンシアター
+DESCRIPTION:Neru × After the Rain（そらる×まふまふ）スペシ
+ ャルライブ。\n\n- 日時：2027年3月6日（土）開場17:00／開
+ 演18:00（JST）\n- 会場：東京ガーデンシアター\n- 出演：N
+ eru / そらる / まふまふ\n- バンド：三矢禅晃（Gt）、白
+ 神真志朗（Ba）、新保惠大（Dr）\n- チケット：特典付指
+ 定席 11\,000円（税込）\n- 最速先行：イープラス 2026年12
+ 月8日〜12月21日（月）23:59\n- 特設サイト：https://neru-live.
+ jp\n\n出典：\n- https://x.com/i/status/2130264815826530610\n- https://p
+ rtimes.jp/main/html/rd/p/000000015.000158827.html\n\nhttps://github.com/zu
+ noser/calendar/issues/131
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/131
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABNQrLEQ
 SEQUENCE:0
 DTSTAMP:20260820T174721Z
@@ -1192,6 +1238,29 @@ DESCRIPTION:## 技術書典22\n\n- 開催日: 2027-04-18（日）\n- 会
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/109
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABm9vO6w
+SEQUENCE:0
+DTSTAMP:20261210T013059Z
+DTSTART;VALUE=DATE:20270430
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:ヒトリエ “From KEDAMONO to AYAKASHI”ASIA TOUR 2027 東京
+ 公演
+LOCATION:Spotify O-EAST
+DESCRIPTION:ヒトリエのライブハウスツアー全国11公演のう
+ ち、東京公演。\n\n- 日時：2027年4月30日（金）開場18:00
+ ／開演19:00（JST）\n- 会場：Spotify O-EAST（東京・渋谷）\n-
+  チケット：スタンディング 5\,500円（税込・ドリンク代
+ 別）\n- FC「HITORI-ATELIER」最速先行：2026年12月10日18:00〜12
+ 月20日（日）23:59\n- オフィシャル先行（イープラス）：
+ 2026年12月26日12:00〜\n\nツアー全11公演（4/30 東京〜6/26 香
+ 川・DIME）。a flood of circleとのスプリットツアー『BEAUTIFU
+ L-EIGHT』（3/2 東京・渋谷CLUB QUATTROほか）も別途あり。\n\
+ n出典：\n- https://x.com/i/status/2130648721327272258\n- https://natali
+ e.mu/music/news/701986\n\nhttps://github.com/zunoser/calendar/issues/134
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/134
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABlFpfWA
 SEQUENCE:0
 DTSTAMP:20261204T032952Z
@@ -1300,6 +1369,32 @@ DESCRIPTION:2027年6月12日（土）・13日（日）の2日間開催。
  ポスト：https://x.com/i/status/2119382864085295199\n\nhttps://github.c
  om/zunoser/calendar/issues/106
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/106
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABm9uXSw
+SEQUENCE:0
+DTSTAMP:20261210T012952Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:いきづらい部！ナンバリングじゃないライブ ～
+ やっちゃえ！スクールアイドル～
+LOCATION:幕張イベントホール（幕張メッセ）
+DESCRIPTION:いきづらい部！初の企画ライブ。ナンバリン
+ グライブとは別枠で、シリーズ楽曲のカバーも披露さ
+ れる。\n\n- 日時：Day.1 2027年7月17日（土）16:30開場／17:30
+ 開演、Day.2 2027年7月18日（日）16:30開場／17:30開演（JST）
+ \n- 会場：幕張イベントホール（千葉・幕張メッセ）\n- 
+ 出演：いきづらい部！（イキヅライブ！ LOVELIVE! BLUEBIRD
+ ）\n- チケット：全席指定 13\,000円（税込）、U-20割引チ
+ ケット 6\,500円（税込・公演当日時点で20歳未満対象）\n
+ - 最速先行：『いきづらい部！ あつまれユニットソン
+ グ！ vol.1』封入申込券 〜2027年1月18日（月）23:59\n\n出典
+ ：\n- https://x.com/i/status/2125916711161618800\n- https://www.lovelive-
+ anime.jp/lovehigh/live/live_detail.php?_id=extra\n\nhttps://github.com/zun
+ oser/calendar/issues/132
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/132
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABNj8Miw
