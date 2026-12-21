@@ -769,6 +769,22 @@ DESCRIPTION:ボカロP・シンガーソングライター syudou の2nd A
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/123
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABo5vprw
+SEQUENCE:0
+DTSTAMP:20261221T094824Z
+DTSTART;VALUE=DATE:20261222
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:TSKaigi Mashup Kansai #3
+LOCATION:株式会社サイバーエージェント 大阪支社
+DESCRIPTION:TSKaigi Mashup Kansai #3 関西でもやるぞ！忘年会ト
+ ーク会。時刻は日本時間（JST）。\n\n- 2026年12月22日（火
+ ）19:00〜21:30\n- 会場：株式会社サイバーエージェント 
+ 大阪支社\n\n公式：https://tskaigi.connpass.com/event/414891/\n\nhtt
+ ps://github.com/zunoser/calendar/issues/135
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/135
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABaXwSbQ
 SEQUENCE:0
 DTSTAMP:20261027T194516Z
@@ -782,26 +798,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABm9up_w
 SEQUENCE:0
-DTSTAMP:20261216T125524Z
+DTSTAMP:20261221T094834Z
 DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20270108
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:『最終楽章 響け！ユーフォニアム』後編〈つな
- ぐ・つむぐ〉バースデー上映
+ ぐ・つむぐ〉あすかバースデー上映
 LOCATION:新宿ピカデリー／MOVIX京都／ミッドランドスクエ
  ア シネマ
 DESCRIPTION:『最終楽章 響け！ユーフォニアム』後編のバ
- ースデー上映。あすかと奏の誕生日にちなんだ再上映
- で、入場者全員にバースデーカードをプレゼント。\n\n-
-  あすかバースデー上映：2026年12月25日（金）19:00の回\n-
-  奏バースデー上映：2027年1月7日（木）19:00の回\n- 会場
- ：新宿ピカデリー／MOVIX京都／ミッドランドスクエア 
- シネマ\n- チケット：一般座席 2\,100円（税込）\n- ロー
- ソンチケット先行（抽選）：2026年12月7日18:00〜12月13日
- （日）23:59\n\n出典：\n- https://x.com/i/status/2129863892738433218\
- n- https://anime-eupho.com/news/\n\nhttps://github.com/zunoser/calendar/is
- sues/133
+ ースデー上映。あすかの誕生日にちなんだ再上映で、
+ 入場者全員にバースデーカードをプレゼント。時刻は
+ 日本時間（JST）。\n\n- あすかバースデー上映：2026年12
+ 月25日（金）19:00の回\n- 会場：新宿ピカデリー／MOVIX京
+ 都／ミッドランドスクエア シネマ\n- チケット：一般座
+ 席 2\,100円（税込）\n- ローソンチケット先行（抽選）：
+ 2026年12月7日18:00〜12月13日（日）23:59\n\n出典：\n- https://x
+ .com/i/status/2129863892738433218\n- https://anime-eupho.com/news/\n\n奏
+ バースデー上映（2027年1月7日）は #136\n\nhttps://github.com/z
+ unoser/calendar/issues/133
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/133
 END:VEVENT
 BEGIN:VEVENT
@@ -843,6 +858,30 @@ DESCRIPTION:秋葉原MOGRAのカウントダウンパーティー。\n\n-
  口沙輔、Aiobahn +81 ほか\n- 出典: https://x.com/MOGRAstaff/status/
  2128817081831526631\n\nhttps://github.com/zunoser/calendar/issues/127
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/127
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlrTkw
+SEQUENCE:0
+DTSTAMP:20261221T094831Z
+DTSTART;VALUE=DATE:20270107
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:『最終楽章 響け！ユーフォニアム』後編〈つな
+ ぐ・つむぐ〉奏バースデー上映
+LOCATION:新宿ピカデリー／MOVIX京都／ミッドランドスクエ
+ ア シネマ
+DESCRIPTION:『最終楽章 響け！ユーフォニアム』後編のバ
+ ースデー上映。奏の誕生日にちなんだ再上映で、入場
+ 者全員にバースデーカードをプレゼント。時刻は日本
+ 時間（JST）。\n\n- 奏バースデー上映：2027年1月7日（木
+ ）19:00の回\n- 会場：新宿ピカデリー／MOVIX京都／ミッド
+ ランドスクエア シネマ\n- チケット：一般座席 2\,100円
+ （税込）\n- ローソンチケット先行（抽選）：2026年12月7
+ 日18:00〜12月13日（日）23:59\n\n出典：\n- https://x.com/i/status
+ /2129863892738433218\n- https://anime-eupho.com/news/\n\n（#133 から日
+ 付ごとに分割。あすかバースデー上映は #133）\n\nhttps://
+ github.com/zunoser/calendar/issues/136
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/136
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABktjUQg
@@ -960,36 +999,28 @@ DESCRIPTION:2027年2月20日（土）開催。時刻は日本時間（JST
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/105
 END:VEVENT
 BEGIN:VEVENT
-UID:I_kwDOT8rdKs8AAAABioBmcQ
+UID:I_kwDOT8rdKs8AAAABqlrxTQ
 SEQUENCE:0
-DTSTAMP:20261126T030859Z
+DTSTAMP:20261221T094855Z
 DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270412
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
 SUMMARY:『響け！ユーフォニアム』公式吹奏楽コンサート
-  北宇治高校吹奏楽部 第10回定期演奏会
-LOCATION:ロームシアター京都 メインホール（2/20）／SGCホ
- ール有明（3/7）／名古屋国際会議場 センチュリーホー
- ル（4/11）
+  北宇治高校吹奏楽部 第10回定期演奏会 京都公演
+LOCATION:ロームシアター京都 メインホール
 DESCRIPTION:シリーズ完結記念、過去最大規模の3都市公演
- 。演奏：プログレッシブ！ウインド・オーケストラ。
- 時刻は日本時間（JST）。\n\n- 京都公演 2027年2月20日（土
- ）ロームシアター京都 メインホール — 昼公演 開場13:3
- 0／開演14:15、夜公演 開場17:15／開演18:00\n- 東京公演 2027
- 年3月7日（日）SGCホール有明 — 昼公演 開場13:30／開演1
- 4:30、夜公演 開場17:30／開演18:30\n- 名古屋公演 2027年4月1
- 1日（日）名古屋国際会議場 センチュリーホール — 昼
- 公演 開場13:00／開演14:00、夜公演 開場17:00／開演18:00\n- 
- 出演：TRUE、黒沢ともよ、安済知佳 ほか（公演により異
- なる）\n- 料金：通常 7\,700円、プレミアムグッズ付き 12
- \,100円（いずれも税込）\n- チケット：最速先行 — 京都
- は2026年11月23日で終了、東京は2026年12月20日23:59まで、
- 名古屋は2027年1月24日23:59まで\n\n公式：https://news.ponycanyo
- n.co.jp/2026/10/126459\nhttps://anime-eupho.com/news/\n出典ポスト：h
- ttps://x.com/i/status/2124427680083001535\n\nhttps://github.com/zunoser/ca
- lendar/issues/112
-URL;VALUE=URI:https://github.com/zunoser/calendar/issues/112
+ の京都公演。演奏：プログレッシブ！ウインド・オー
+ ケストラ。時刻は日本時間（JST）。\n\n- 2027年2月20日（
+ 土）ロームシアター京都 メインホール — 昼公演 開場1
+ 3:30／開演14:15、夜公演 開場17:15／開演18:00\n- 出演：TRUE
+ 、黒沢ともよ、安済知佳 ほか（公演により異なる）\n- 
+ 料金：通常 7\,700円、プレミアムグッズ付き 12\,100円（
+ いずれも税込）\n- チケット：最速先行は2026年11月23日
+ で終了\n\n公式：https://news.ponycanyon.co.jp/2026/10/126459\nhttps:
+ //anime-eupho.com/news/\n出典ポスト：https://x.com/i/status/21244276
+ 80083001535\n\n（#112 から日付ごとに分割）\n\nhttps://github.co
+ m/zunoser/calendar/issues/144
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/144
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABjphHDA
@@ -1034,6 +1065,30 @@ DESCRIPTION:Neru × After the Rain（そらる×まふまふ）スペシ
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/131
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlrzXA
+SEQUENCE:0
+DTSTAMP:20261221T094856Z
+DTSTART;VALUE=DATE:20270307
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:『響け！ユーフォニアム』公式吹奏楽コンサート
+  北宇治高校吹奏楽部 第10回定期演奏会 東京公演
+LOCATION:SGCホール有明
+DESCRIPTION:シリーズ完結記念、過去最大規模の3都市公演
+ の東京公演。演奏：プログレッシブ！ウインド・オー
+ ケストラ。時刻は日本時間（JST）。\n\n- 2027年3月7日（
+ 日）SGCホール有明 — 昼公演 開場13:30／開演14:30、夜公
+ 演 開場17:30／開演18:30\n- 出演：TRUE、黒沢ともよ、安済
+ 知佳 ほか（公演により異なる）\n- 料金：通常 7\,700円
+ 、プレミアムグッズ付き 12\,100円（いずれも税込）\n- 
+ チケット：最速先行は2026年12月20日23:59で終了\n\n公式：
+ https://news.ponycanyon.co.jp/2026/10/126459\nhttps://anime-eupho.com/news
+ /\n出典ポスト：https://x.com/i/status/2124427680083001535\n\n（#112
+  から日付ごとに分割）\n\nhttps://github.com/zunoser/calendar/iss
+ ues/145
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/145
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABNQrLEQ
 SEQUENCE:0
 DTSTAMP:20260820T174721Z
@@ -1071,6 +1126,27 @@ DESCRIPTION:ホロライブプロダクション全体イベント。時
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/118
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlr68w
+SEQUENCE:0
+DTSTAMP:20261221T094903Z
+DTSTART;VALUE=DATE:20270313
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:初音ミクシンフォニー2027 featuring 39ch 横浜公演
+LOCATION:パシフィコ横浜 国立大ホール
+DESCRIPTION:バーチャルシンガー楽曲をフルオーケストラ
+ で演奏するコンサートの横浜公演。時刻は日本時間（JS
+ T）。\n\n- 2027年3月13日（土）パシフィコ横浜 国立大ホ
+ ール — 開場17:00／開演18:00。指揮：栗田博文、演奏：
+ 東京フィルハーモニー交響楽団、司会：初音ミク\n\n- 
+ 料金：SS席 18\,000円／S席 9\,900円／A席 8\,800円／U-18席 3\,9
+ 00円（eventernoteより）\n- チケット：ローソンチケットで
+ 先行受付中\n\n公式：https://sp.wmg.jp/mikusymphony/2027featuring39
+ ch/\n\n（#122 から日付ごとに分割）\n\nhttps://github.com/zunose
+ r/calendar/issues/147
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/147
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABl7ew9g
 SEQUENCE:0
 DTSTAMP:20261207T071033Z
@@ -1092,33 +1168,6 @@ DESCRIPTION:アニメ『ぼっち・ざ・ろっく！』の劇中バン
  ポスト：https://x.com/i/status/2129048127181041977\n\nhttps://github.c
  om/zunoser/calendar/issues/130
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/130
-END:VEVENT
-BEGIN:VEVENT
-UID:I_kwDOT8rdKs8AAAABktkB1w
-SEQUENCE:0
-DTSTAMP:20261203T014848Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270411
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:初音ミクシンフォニー2027 featuring 39ch
-LOCATION:パシフィコ横浜 国立大ホール（3/13）／東京オペ
- ラシティ コンサートホール（4/10）
-DESCRIPTION:バーチャルシンガー楽曲をフルオーケストラ
- で演奏するコンサート。時刻は日本時間（JST）。\n\n- 
- 横浜公演 2027年3月13日（土）パシフィコ横浜 国立大ホ
- ール — 開場17:00／開演18:00。指揮：栗田博文、演奏：
- 東京フィルハーモニー交響楽団、司会：初音ミク\n- 東
- 京公演 2027年4月10日（土）東京オペラシティ コンサー
- トホール — 開場13:30／開演14:30。指揮：佐々木新平、
- 演奏：東京フィルハーモニー交響楽団、司会：藤田咲\n
- ※東京公演はフルオーケストラによる生演奏のみで、
- 初音ミクの歌唱やスクリーン映像による演出なし\n\n- 
- 料金：SS席 18\,000円／S席 9\,900円／A席 8\,800円／U-18席 3\,9
- 00円（横浜公演、eventernoteより）\n- チケット：ローソン
- チケットで先行受付中\n\n公式：https://sp.wmg.jp/mikusymphony/
- 2027featuring39ch/\n\nhttps://github.com/zunoser/calendar/issues/122
-URL;VALUE=URI:https://github.com/zunoser/calendar/issues/122
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABioBZOA
@@ -1218,6 +1267,51 @@ DESCRIPTION:ボカロP出演のDJ LIVE「キラハピLive」。秋葉原
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/116
 END:VEVENT
 BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlr80A
+SEQUENCE:0
+DTSTAMP:20261221T094905Z
+DTSTART;VALUE=DATE:20270410
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:初音ミクシンフォニー2027 featuring 39ch 東京公演
+LOCATION:東京オペラシティ コンサートホール
+DESCRIPTION:バーチャルシンガー楽曲をフルオーケストラ
+ で演奏するコンサートの東京公演。時刻は日本時間（JS
+ T）。\n\n- 2027年4月10日（土）東京オペラシティ コンサ
+ ートホール — 開場13:30／開演14:30。指揮：佐々木新平
+ 、演奏：東京フィルハーモニー交響楽団、司会：藤田
+ 咲\n※東京公演はフルオーケストラによる生演奏のみで
+ 、初音ミクの歌唱やスクリーン映像による演出なし\n\n-
+  チケット：ローソンチケットで先行受付中\n\n公式：htt
+ ps://sp.wmg.jp/mikusymphony/2027featuring39ch/\n\n（#122 から日付ご
+ とに分割）\n\nhttps://github.com/zunoser/calendar/issues/148
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/148
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlr1gA
+SEQUENCE:0
+DTSTAMP:20261221T094858Z
+DTSTART;VALUE=DATE:20270411
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:『響け！ユーフォニアム』公式吹奏楽コンサート
+  北宇治高校吹奏楽部 第10回定期演奏会 名古屋公演
+LOCATION:名古屋国際会議場 センチュリーホール
+DESCRIPTION:シリーズ完結記念、過去最大規模の3都市公演
+ の名古屋公演。演奏：プログレッシブ！ウインド・オ
+ ーケストラ。時刻は日本時間（JST）。\n\n- 2027年4月11日
+ （日）名古屋国際会議場 センチュリーホール — 昼公
+ 演 開場13:00／開演14:00、夜公演 開場17:00／開演18:00\n- 出
+ 演：TRUE、黒沢ともよ、安済知佳 ほか（公演により異な
+ る）\n- 料金：通常 7\,700円、プレミアムグッズ付き 12\,1
+ 00円（いずれも税込）\n- チケット：最速先行 2027年1月24
+ 日23:59まで\n\n公式：https://news.ponycanyon.co.jp/2026/10/126459\nh
+ ttps://anime-eupho.com/news/\n出典ポスト：https://x.com/i/status/212
+ 4427680083001535\n\n（#112 から日付ごとに分割）\n\nhttps://gith
+ ub.com/zunoser/calendar/issues/146
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/146
+END:VEVENT
+BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABiRcAkQ
 SEQUENCE:0
 DTSTAMP:20261201T032557Z
@@ -1300,32 +1394,88 @@ DESCRIPTION:『ガールズバンドクライ』完全新作劇場版。20
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/113
 END:VEVENT
 BEGIN:VEVENT
-UID:I_kwDOT8rdKs8AAAABioAgug
+UID:I_kwDOT8rdKs8AAAABqlrZRw
 SEQUENCE:0
-DTSTAMP:20261126T030725Z
+DTSTAMP:20261221T094836Z
 DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270710
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
-SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏-
-LOCATION:札幌PENNY LANE24（5/28）／仙台Rensa（5/30）／高松fest
- halle（6/5）／DRUM LOGOS（6/6）／Zepp Nagoya（6/25）／Zepp Osaka 
- Bayside（6/26）／Zepp DiverCity (TOKYO)（7/9）
-DESCRIPTION:DUSTCELLの全国7都市ワンマンツアー。2026年11月23
- 日のぴあアリーナMM公演「DUSTCELL LIVE 2026 -道-」で発表さ
- れた。時刻は日本時間（JST）。\n\n- 2027年5月28日（金）
- 札幌PENNY LANE24 — OPEN 18:30 / START 19:00\n- 2027年5月30日（日
- ）仙台Rensa — OPEN 17:00 / START 18:00\n- 2027年6月5日（土）高
- 松festhalle — OPEN 16:30 / START 17:30\n- 2027年6月6日（日）DRUM 
- LOGOS — OPEN 16:30 / START 17:30\n- 2027年6月25日（金）Zepp Nagoya
-  — OPEN 18:00 / START 19:00\n- 2027年6月26日（土）Zepp Osaka Baysi
- de — OPEN 17:00 / START 18:00\n- 2027年7月9日（金）Zepp DiverCity 
- (TOKYO) — OPEN 18:00 / START 19:00\n\n- 料金：¥7\,500（税込、ド
- リンク代別途）\n- チケット：ファンクラブ「DUSTROOM」
- 先行受付中、2026年12月6日（日）23:59まで\n\n公式発表：h
- ttps://x.com/i/status/2124843567067877720\nhttps://natalie.mu/music/news/6
- 99300\n\nhttps://github.com/zunoser/calendar/issues/110
-URL;VALUE=URI:https://github.com/zunoser/calendar/issues/110
+SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏- 札幌公
+ 演
+LOCATION:札幌PENNY LANE24
+DESCRIPTION:DUSTCELLの全国7都市ワンマンツアーの札幌公演
+ 。2026年11月23日のぴあアリーナMM公演「DUSTCELL LIVE 2026 -
+ 道-」で発表された。時刻は日本時間（JST）。\n\n- 2027年
+ 5月28日（金）札幌PENNY LANE24 — OPEN 18:30 / START 19:00\n\n- 料
+ 金：¥7\,500（税込、ドリンク代別途）\n- チケット：フ
+ ァンクラブ「DUSTROOM」先行は2026年12月6日（日）23:59で終
+ 了\n\n公式発表：https://x.com/i/status/2124843567067877720\nhttps://
+ natalie.mu/music/news/699300\n\n（#110 から日付ごとに分割）\n\n
+ https://github.com/zunoser/calendar/issues/137
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/137
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlrbuQ
+SEQUENCE:0
+DTSTAMP:20261221T094837Z
+DTSTART;VALUE=DATE:20270530
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏- 仙台公
+ 演
+LOCATION:仙台Rensa
+DESCRIPTION:DUSTCELLの全国7都市ワンマンツアーの仙台公演
+ 。2026年11月23日のぴあアリーナMM公演「DUSTCELL LIVE 2026 -
+ 道-」で発表された。時刻は日本時間（JST）。\n\n- 2027年
+ 5月30日（日）仙台Rensa — OPEN 17:00 / START 18:00\n\n- 料金：
+ ¥7\,500（税込、ドリンク代別途）\n- チケット：ファン
+ クラブ「DUSTROOM」先行は2026年12月6日（日）23:59で終了\n\
+ n公式発表：https://x.com/i/status/2124843567067877720\nhttps://natali
+ e.mu/music/news/699300\n\n（#110 から日付ごとに分割）\n\nhttps:
+ //github.com/zunoser/calendar/issues/138
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/138
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlrd4g
+SEQUENCE:0
+DTSTAMP:20261221T094839Z
+DTSTART;VALUE=DATE:20270605
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏- 高松公
+ 演
+LOCATION:高松festhalle
+DESCRIPTION:DUSTCELLの全国7都市ワンマンツアーの高松公演
+ 。2026年11月23日のぴあアリーナMM公演「DUSTCELL LIVE 2026 -
+ 道-」で発表された。時刻は日本時間（JST）。\n\n- 2027年
+ 6月5日（土）高松festhalle — OPEN 16:30 / START 17:30\n\n- 料金
+ ：¥7\,500（税込、ドリンク代別途）\n- チケット：ファ
+ ンクラブ「DUSTROOM」先行は2026年12月6日（日）23:59で終了
+ \n\n公式発表：https://x.com/i/status/2124843567067877720\nhttps://nat
+ alie.mu/music/news/699300\n\n（#110 から日付ごとに分割）\n\nhtt
+ ps://github.com/zunoser/calendar/issues/139
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/139
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlrgAA
+SEQUENCE:0
+DTSTAMP:20261221T094841Z
+DTSTART;VALUE=DATE:20270606
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏- 福岡公
+ 演
+LOCATION:DRUM LOGOS
+DESCRIPTION:DUSTCELLの全国7都市ワンマンツアーの福岡公演
+ 。2026年11月23日のぴあアリーナMM公演「DUSTCELL LIVE 2026 -
+ 道-」で発表された。時刻は日本時間（JST）。\n\n- 2027年
+ 6月6日（日）DRUM LOGOS — OPEN 16:30 / START 17:30\n\n- 料金：¥7
+ \,500（税込、ドリンク代別途）\n- チケット：ファンク
+ ラブ「DUSTROOM」先行は2026年12月6日（日）23:59で終了\n\n
+ 公式発表：https://x.com/i/status/2124843567067877720\nhttps://natalie
+ .mu/music/news/699300\n\n（#110 から日付ごとに分割）\n\nhttps:/
+ /github.com/zunoser/calendar/issues/140
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/140
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABjpgomw
@@ -1369,6 +1519,69 @@ DESCRIPTION:2027年6月12日（土）・13日（日）の2日間開催。
  ポスト：https://x.com/i/status/2119382864085295199\n\nhttps://github.c
  om/zunoser/calendar/issues/106
 URL;VALUE=URI:https://github.com/zunoser/calendar/issues/106
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlriGg
+SEQUENCE:0
+DTSTAMP:20261221T094842Z
+DTSTART;VALUE=DATE:20270625
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏- 名古屋
+ 公演
+LOCATION:Zepp Nagoya
+DESCRIPTION:DUSTCELLの全国7都市ワンマンツアーの名古屋公
+ 演。2026年11月23日のぴあアリーナMM公演「DUSTCELL LIVE 2026 
+ -道-」で発表された。時刻は日本時間（JST）。\n\n- 2027
+ 年6月25日（金）Zepp Nagoya — OPEN 18:00 / START 19:00\n\n- 料金
+ ：¥7\,500（税込、ドリンク代別途）\n- チケット：ファ
+ ンクラブ「DUSTROOM」先行は2026年12月6日（日）23:59で終了
+ \n\n公式発表：https://x.com/i/status/2124843567067877720\nhttps://nat
+ alie.mu/music/news/699300\n\n（#110 から日付ごとに分割）\n\nhtt
+ ps://github.com/zunoser/calendar/issues/141
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/141
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlrkOA
+SEQUENCE:0
+DTSTAMP:20261221T094848Z
+DTSTART;VALUE=DATE:20270626
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏- 大阪公
+ 演
+LOCATION:Zepp Osaka Bayside
+DESCRIPTION:DUSTCELLの全国7都市ワンマンツアーの大阪公演
+ 。2026年11月23日のぴあアリーナMM公演「DUSTCELL LIVE 2026 -
+ 道-」で発表された。時刻は日本時間（JST）。\n\n- 2027年
+ 6月26日（土）Zepp Osaka Bayside — OPEN 17:00 / START 18:00\n\n- 料
+ 金：¥7\,500（税込、ドリンク代別途）\n- チケット：フ
+ ァンクラブ「DUSTROOM」先行は2026年12月6日（日）23:59で終
+ 了\n\n公式発表：https://x.com/i/status/2124843567067877720\nhttps://
+ natalie.mu/music/news/699300\n\n（#110 から日付ごとに分割）\n\n
+ https://github.com/zunoser/calendar/issues/142
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/142
+END:VEVENT
+BEGIN:VEVENT
+UID:I_kwDOT8rdKs8AAAABqlrrgg
+SEQUENCE:0
+DTSTAMP:20261221T094850Z
+DTSTART;VALUE=DATE:20270709
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SUMMARY:DUSTCELL TOUR 2027 -僕らの、なんでもない夏- 東京公
+ 演
+LOCATION:Zepp DiverCity (TOKYO)
+DESCRIPTION:DUSTCELLの全国7都市ワンマンツアーの東京公演
+ 。2026年11月23日のぴあアリーナMM公演「DUSTCELL LIVE 2026 -
+ 道-」で発表された。時刻は日本時間（JST）。\n\n- 2027年
+ 7月9日（金）Zepp DiverCity (TOKYO) — OPEN 18:00 / START 19:00\n\n- 
+ 料金：¥7\,500（税込、ドリンク代別途）\n- チケット：
+ ファンクラブ「DUSTROOM」先行は2026年12月6日（日）23:59で
+ 終了\n\n公式発表：https://x.com/i/status/2124843567067877720\nhttps
+ ://natalie.mu/music/news/699300\n\n（#110 から日付ごとに分割）\
+ n\nhttps://github.com/zunoser/calendar/issues/143
+URL;VALUE=URI:https://github.com/zunoser/calendar/issues/143
 END:VEVENT
 BEGIN:VEVENT
 UID:I_kwDOT8rdKs8AAAABm9uXSw
