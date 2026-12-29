@@ -1,11 +1,11 @@
 # カレンダー
 
 <!-- zunocal:calendar:current:start -->
-![今月のカレンダー](assets/calendar-current-d3bb37e70029.svg)
+![今月のカレンダー](assets/calendar-current-ef8c76e12ee2.svg)
 <!-- zunocal:calendar:current:end -->
 
 <!-- zunocal:calendar:next:start -->
-![来月のカレンダー](assets/calendar-next-d3bb37e70029.svg)
+![来月のカレンダー](assets/calendar-next-ef8c76e12ee2.svg)
 <!-- zunocal:calendar:next:end -->
 
 [zunoser Project #3](https://github.com/orgs/zunoser/projects/3)
